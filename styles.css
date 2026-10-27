@@ -93,20 +93,22 @@ button:focus-visible {
 }
 
 .brand-mark {
-  display: grid;
+  display: block;
+  flex: 0 0 auto;
   width: 40px;
   height: 40px;
-  place-items: center;
+  overflow: hidden;
   border: 1px solid #53634b;
-  border-radius: 13px;
-  color: var(--text);
-  font-size: 0.88rem;
-  font-weight: 700;
-  letter-spacing: -0.07em;
+  border-radius: 50%;
+  background: #253027;
 }
 
-.brand-mark > span {
-  color: var(--lime);
+.brand-mark img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  object-fit: cover;
 }
 
 .brand-name {
@@ -1129,7 +1131,6 @@ p {
   .brand-mark {
     width: 36px;
     height: 36px;
-    border-radius: 11px;
   }
 
   .menu-toggle {
