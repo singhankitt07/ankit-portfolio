@@ -31,7 +31,11 @@ body {
   margin: 0;
   overflow-x: clip;
   background:
-    radial-gradient(ellipse at 87% 14%, rgb(137 216 191 / 7%), transparent 26rem),
+    radial-gradient(
+      ellipse at 87% 14%,
+      rgb(137 216 191 / 7%),
+      transparent 26rem
+    ),
     var(--page);
   color: var(--text);
 }
@@ -229,6 +233,12 @@ p {
   line-height: 1.8;
 }
 
+.hero-summary strong,
+.intro-detail strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
@@ -247,7 +257,10 @@ p {
   font-size: 0.79rem;
   font-weight: 600;
   text-decoration: none;
-  transition: transform 160ms ease, background 160ms ease, border-color 160ms ease;
+  transition:
+    transform 160ms ease,
+    background 160ms ease,
+    border-color 160ms ease;
 }
 
 .button:hover {
@@ -324,7 +337,9 @@ p {
   border: 1px solid #344139;
   border-radius: 18px;
   background: linear-gradient(150deg, rgb(31 40 34 / 96%), rgb(19 25 21 / 98%));
-  box-shadow: 0 28px 75px rgb(0 0 0 / 35%), 0 0 55px rgb(137 216 191 / 5%);
+  box-shadow:
+    0 28px 75px rgb(0 0 0 / 35%),
+    0 0 55px rgb(137 216 191 / 5%);
   transform: rotate(2deg);
 }
 
@@ -733,12 +748,18 @@ p {
   height: 190px;
   border: 1px solid rgb(255 216 203 / 34%);
   border-radius: 50%;
-  box-shadow: 0 0 0 24px rgb(255 216 203 / 4%), 0 0 0 49px rgb(255 216 203 / 4%);
+  box-shadow:
+    0 0 0 24px rgb(255 216 203 / 4%),
+    0 0 0 49px rgb(255 216 203 / 4%);
 }
 
 .news-visual {
   background:
-    radial-gradient(ellipse at 90% 15%, rgb(232 178 101 / 24%), transparent 33%),
+    radial-gradient(
+      ellipse at 90% 15%,
+      rgb(232 178 101 / 24%),
+      transparent 33%
+    ),
     linear-gradient(138deg, #22342e, #18241f 65%, #17201c);
 }
 
@@ -840,7 +861,9 @@ p {
   border-radius: 50%;
   color: var(--lime);
   text-decoration: none;
-  transition: background 160ms ease, color 160ms ease;
+  transition:
+    background 160ms ease,
+    color 160ms ease;
 }
 
 .project-arrow:hover {
